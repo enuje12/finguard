@@ -160,8 +160,8 @@ A proposed 50/50 A/B experiment compares the existing transaction-detail experie
 
 | Document | Description |
 |---|---|
-| [Product Requirements Document (PRD)](docs/FinGuard PRD.pdf) | Objectives, personas, requirements, prioritisation, metrics and risks. |
-| [Product Case Study](docs/Case Study.pdf) | Problem analysis, product decisions, AI safety, validation and roadmap. |
+| [Product Requirements Document (PRD)](docs/FinGuard%20PRD.pdf) | Objectives, personas, requirements, prioritisation, metrics and risks. |
+| [Product Case Study](docs/Case%20Study.pdf) | Problem analysis, product decisions, AI safety, validation and roadmap. |
 
 ## 10. Technology Stack
 
