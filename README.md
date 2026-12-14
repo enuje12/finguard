@@ -11,9 +11,9 @@ FinGuard is a fintech product designed to reduce uncertainty around failed UPI p
      <strong>Live Demo</strong>
   </a>
   &nbsp; | &nbsp;
-  <a href="docs/FinGuard_PRD.pdf">Product PRD</a>
+  <a href="docs/FinGuard PRD.pdf">Product PRD</a>
   &nbsp; | &nbsp;
-  <a href="docs/FinGuard_Case_Study.pdf">Case Study</a>
+  <a href="docs/Case Study.pdf">Case Study</a>
 </p>
 
 <p align="center">
